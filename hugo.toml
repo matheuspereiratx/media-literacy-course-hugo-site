@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Media Literacy Class"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Classroom materials for teaching how images get faked and checked."
